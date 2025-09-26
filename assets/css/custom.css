@@ -1,0 +1,12 @@
+/* Custom styles for the product card */
+.custom-product-card {
+    padding: 10px; /* Adjust the padding as needed */
+    transition: transform 0.2s; /* Add smooth transition for hover effect */
+}
+
+/* Reduce the hover size and change the background color */
+.custom-product-card:hover {
+    transform: scale(0.95); /* Adjust the scale factor as needed */
+    background-color: #f0f0f0; /* Change the background color on hover */
+}
+/* PLACE YOU CUSTOM STYLES IN THIS FILE */
